@@ -1,0 +1,40 @@
+mode = "dark"
+
+# The Remainder — Cosmic Midnight, Molten Solar Amber, Meridian Amethyst & Electric Veyran Cyan
+accent = "#f5a638"
+selection = "#1d3d4f"
+muted = "#546b80"
+
+splash_accent = "#3ad8d6"
+splash_foreground = "#eee8dc"
+
+background = "#0e151f"
+dark_background = "#0a1017"
+darker_background = "#06090e"
+lighter_background = "#182433"
+
+foreground = "#eee8dc"
+dark_foreground = "#8399ac"
+light_foreground = "#cfc8bc"
+bright_foreground = "#fbf7ef"
+
+hyprland_active_border = "rgba(f5a638ee) rgba(c87cf5ee) rgba(3ad8d6ee) 45deg"
+hyprland_inactive_border = "rgba(253848aa)"
+active_border_color = "#f5a638"
+active_tab_background = "#214357"
+
+red = "#f26b5e"
+yellow = "#f5c252"
+orange = "#f2944e"
+green = "#5ed19a"
+cyan = "#3ad8d6"
+blue = "#64a8f0"
+magenta = "#c87cf5"
+brown = "#9c6844"
+
+bright_red = "#ff8c80"
+bright_yellow = "#ffd875"
+bright_green = "#82ebba"
+bright_cyan = "#6ef2ef"
+bright_blue = "#8cc4ff"
+bright_magenta = "#dfa0ff"
